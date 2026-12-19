@@ -3,14 +3,14 @@
     <channel>
         <title>Scholarly Review Room</title>
         <item>
-            <title>0.16.1</title>
-            <pubDate>Wed, 21 Oct 2026 13:12:32 -0500</pubDate>
+            <title>0.16.2</title>
+            <pubDate>Sat, 19 Dec 2026 07:21:11 -0600</pubDate>
             <link>https://github.com/jgassens/grant-review-bot-updates</link>
-            <sparkle:version>69</sparkle:version>
-            <sparkle:shortVersionString>0.16.1</sparkle:shortVersionString>
+            <sparkle:version>70</sparkle:version>
+            <sparkle:shortVersionString>0.16.2</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <enclosure url="https://github.com/jgassens/grant-review-bot-updates/releases/download/v0.16.1/Scholarly-Review-Room-0.16.1-arm64.zip" length="223620911" type="application/octet-stream" sparkle:edSignature="mJxajPG8a7LzpvSw9ghDas9N3fYh2p/I59lQjiii6KujFGlx5eRdOba3z/g8Q43LAcgeCLTUIcsckvMASqYKAQ=="/>
+            <enclosure url="https://github.com/jgassens/grant-review-bot-updates/releases/download/v0.16.2/Scholarly-Review-Room-0.16.2-arm64.zip" length="223669877" type="application/octet-stream" sparkle:edSignature="YsmAtBmkdwvrWgtKPDAbqCpvav2SbdiGsQSsowOt1sckXZoC9iCZln1hTdrcvFSBpOEls0TvjGguD3/YdbVlDg=="/>
         </item>
     </channel>
 </rss>
