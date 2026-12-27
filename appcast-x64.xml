@@ -1,0 +1,15 @@
+<?xml version="1.0" standalone="yes"?>
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+    <channel>
+        <title>Scholarly Review Room</title>
+        <item>
+            <title>0.17.1</title>
+            <pubDate>Sun, 27 Dec 2026 15:32:55 -0600</pubDate>
+            <link>https://github.com/jgassens/grant-review-bot-updates</link>
+            <sparkle:version>73</sparkle:version>
+            <sparkle:shortVersionString>0.17.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/jgassens/grant-review-bot-updates/releases/download/v0.17.1/Scholarly-Review-Room-0.17.1-x64.zip" length="235207896" type="application/octet-stream" sparkle:edSignature="an5i7BmxYhKge9d4RwmQlAuFmLxGa37CQw/65oV8rzrZMHgFa4frvnUAqem1DHdjNcXCPFYc5FQ8vI1vAiiHAA=="/>
+        </item>
+    </channel>
+</rss>
